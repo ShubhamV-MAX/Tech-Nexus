@@ -88,10 +88,3 @@ With this change, words made only of letters are accepted. Empty input, digits, 
 - No decryption function is included.
 - `complex_Shift` prints the intermediate list, which is mainly useful for debugging.
 
-## Possible Improvements
-
-- Add a function that reverses the rearrangement
-- Remove the debug `print(joint)`
-- Add unit tests
-- Rename `complex_Shift` to `complex_shift` to follow PEP 8
-- Correct the spelling mistakes in the docstring
